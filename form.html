@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="./home.html">[HOME]</a>
+    </nav>
+    <h1>Visitor Analysis Form</h1>
+
+    <p>
+        This form collects basic information to analyze website visitors.
+    </p>
+
+    <form action="./thankyou.html" method="get" target="_blank" >
+
+        <table cellpadding="8">
+
+            <tr>
+                <td>Visitor Name:</td>
+                <td><input type="text" name="visitor_name" id="name" required></td>
+            </tr>
+
+            <tr>
+                <td>Email:</td>
+                <td><input type="email" name="visitor_email" id="email" required></td>
+            </tr>
+
+            <tr>
+                <td>Age Group:</td>
+                <td>
+                    <select name="age_group" id="age" required>
+                        <option value="">Select</option>
+                        <option>Below 18</option>
+                        <option>18 - 25</option>
+                        <option>26 - 35</option>
+                        <option>36 - 50</option>
+                        <option>Above 50</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" id="male"> Male
+                    <input type="radio" name="gender" id="female"> Female
+                </td>
+            </tr>
+
+            <tr>
+                <td>Purpose of Visit:</td>
+                <td>
+                    <input type="checkbox" name="purpose" id="study"> Study
+                    <input type="checkbox" name="purpose" id="information"> Information
+                    <input type="checkbox" name="purpose" id="tourism"> Tourism
+                </td>
+            </tr>
+
+            <tr>
+                <td>How did you find this site?</td>
+                <td>
+                    <select name="source">
+                        <option>Search Engine</option>
+                        <option>Social Media</option>
+                        <option>Friend</option>
+                        <option>Direct Visit</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Feedback:</td>
+                <td>
+                    <textarea name="feedback" rows="4" cols="30"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>
+                    <button type="submit" action="./thankyou.html">Submit</button>
+                    <button type="reset">Reset</button>
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+
+</body>
+
+</html>
