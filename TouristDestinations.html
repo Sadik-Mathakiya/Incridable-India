@@ -38,9 +38,12 @@
         img{
                 margin-top: 30px;
             margin-left: 300px;
-            margin-right: 300px;
+            margin-right: 100px;
             border: 2px solid black;
             border-radius: 10px;
+            height: 400px;
+            width: 1040px;
+            
         }
       
         .content{
@@ -51,14 +54,20 @@
             margin-top: 500px;
             backdrop-filter:blur(90px);
             box-shadow:none 10px black;
-            
+             padding-left: 20px;
+            padding-right: 20px;
         }
         h1{
             border-radius: 10px;
             border: 1px solid black;
             margin-right: 450px;
-            margin-left:450px ;
+            margin-left:400px ;
             align-content: center;
+            text-align: center;
+            height:90px;
+            width: 200px;
+           
+
             
         }h1:hover{
             transition: 1.2s;
@@ -74,6 +83,27 @@
   background-position: center;        
   background-attachment: fixed;       
 }
+.new{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.new1:hover{
+        background-color: antiquewhite;
+        transition: 1.2s;
+        border: 1px solid black;
+        border-radius: 5px;
+        
+    } footer{
+            margin-top: 20px;
+            padding-left: 100px;
+            background-color:cornflowerblue;
+            margin-left: -10px;
+             margin-right: -8px;
+             padding-top: 30px;
+             padding-bottom: 30px;
+             border: 2px solid black;
+        }
     </style>
 </head>
 
@@ -93,7 +123,7 @@
         <h1>Tourist Destinations</h1>
 
     <p>
-        Tourist destinations are places that attract visitors because of their natural
+       ➢ Tourist destinations are places that attract visitors because of their natural
         beauty, historical importance, culture, adventure, or entertainment value.
         Tourism plays a major role in the economic and cultural development of a country.
         People travel to different destinations to relax, explore new cultures, learn
@@ -193,24 +223,26 @@
             sustainable tourism for future generations.
         </li>
     </ul>
-    <ul type="disc">
+    
         <b>
-            <h1>
+            <h2>
                 <marquee behavior="scroll" direction="right">Best Place For Taurism</marquee>
-            </h1>
+            </h2>
         </b>
 
-        <li>
+    <ul type="disc" class="new">
+        <li class="new1">
             <a href="./tajmahal.html">Taj Mahal</a>
         </li>
-        <li>
+        <li class="new1">
             <a href="./kutubminar.html">Kutubminar</a>
         </li>
-        <li>
+        <li class="new1">
             <a href="./gateway.html">Gate Way Of India</a>
         </li>
         
     </ul>
+
 
     <h2>Conclusion</h2>
 
@@ -223,6 +255,9 @@
         future generations.
     </p>
     </div>
+    <footer>
+              &copy;Sadik Mathakiya
+   </footer>
 </body>
 
 </html>
