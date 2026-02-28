@@ -6,127 +6,157 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        a{
-         text-decoration: none;
-        }
-        nav {
-        border: 2px solid black;
-        border-radius: 10px;
-            background-color: cornflowerblue;
-            padding:30px;
-            display:flex;
-            justify-content: space-around;
-            border-radius: 10px;
-            
+        a {
+            text-decoration: none;
         }
 
-            
-            .nav:hover {
-                
-                transition-timing-function: ease-in-out;
-                transition: 1.2s;
-                background-color: rgb(247, 217, 179);
-                padding: 15px 30px;
-                border-radius: 10px;
-                margin:-15px;
-                
-                
-            }
-            
-        
-        img{
-                margin-top: 30px;
+        nav {
+            border: 2px solid black;
+            border-radius: 10px;
+            background-color: cornflowerblue;
+            padding: 30px;
+            display: flex;
+            justify-content: space-around;
+            border-radius: 10px;
+
+        }
+
+
+        .nav:hover {
+
+            transition-timing-function: ease-in-out;
+            transition: 1.2s;
+            background-color: rgb(247, 217, 179);
+            padding: 15px 30px;
+            border-radius: 10px;
+            margin: -15px;
+
+
+        }
+
+
+        img {
+            margin-top: 30px;
             margin-left: 300px;
             margin-right: 300px;
             border: 2px solid black;
             border-radius: 10px;
         }
-      
-        .content{
+
+        .content {
             border: 2px solid rgb(11, 8, 8);
             border-radius: 10px;
             margin-left: 100px;
             margin-right: 100px;
             margin-top: 500px;
-            backdrop-filter:blur(90px);
-            box-shadow:none 10px black;
-            
+            backdrop-filter: blur(90px);
+            box-shadow: none 10px black;
+            padding-left: 20px;
+            margin-bottom: 100px;
+            padding-right: 20px;
         }
-        h1{
+
+        h1 {
             border-radius: 10px;
             border: 1px solid black;
-            margin-right: 450px;
-            margin-left:450px ;
-            align-content: center;
-            
-        }h1:hover{
+            margin-right: 400px;
+            margin-left: 400px;
+            display: flex;
+            justify-content: center ;
+
+        }
+
+        h1:hover {
             transition: 1.2s;
-            transform:scale(1.01);
+            transform: scale(1.01);
             box-shadow: 10px black;
-        } p{
+        }
+
+        p {
             border-radius: 10px;
-            
-        }  body {
-  background-image: url(./skyblue.jpg);
-  background-repeat: no-repeat;     
-  background-size: cover;            
-  background-position: center;        
-  background-attachment: fixed;       
-}
+
+        }
+
+        body {
+            background-image: url(./skyblue.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        footer {
+            margin-top: 20px;
+            padding-left: 100px;
+            background-color: cornflowerblue;
+            margin-left: -10px;
+            margin-right: -8px;
+            padding-top: 30px;
+            padding-bottom: 30px;
+            border: 2px solid black;
+        }
     </style>
 </head>
 
 <body>
-   <nav>
-        <a href="./home.html">[HOME]</a>
-      <a href="./Culture.html">[CULTURE]</a>
-    <a href="./TouristDestinations.html">[TOURISTDESTINATION]</a>
-        <a href="./statedata.html">[STATE DATA TABLE]</a>
-        <a href="./about.html">[ABOUT INDIA]</a>
-        <a href="./contact.html">[CONTACT US]</a>
-
+    <nav>
+        <a class="nav" href="./home.html">HOME</a>
+        <a class="nav" href="./Culture.html">CULTURE</a>
+        <a class="nav" href="./TouristDestinations.html">TOURISTDESTINATION</a>
+        <a class="nav" href="./statedata.html">STATE DATA TABLE</a>
+        <a class="nav" href="./about.html">ABOUT INDIA</a>
+        <a class="nav" href="./contact.html">CONTACT US</a>
 
     </nav>
     <img src="./image/Qutub-Minar.jpg" alt="Image Not Founded" height="400px" align="right">
     <div class="content">
         <h1>Qutub Minar</h1>
-    <p>Qutub Minar, a towering red sandstone victory monument in Delhi, was started by Qutb-ud-din Aibak in 1199 to
-        celebrate Muslim conquest, with its first story built, then expanded by Iltutmish with three more stories, and
-        finally repaired and topped by Firoz Shah Tughlaq in the 14th century after lightning damage, serving as a
-        symbol of early Delhi Sultanate power and a call-to-prayer tower. This UNESCO site, featuring intricate Arabic
-        inscriptions and Indo-Islamic architecture, stands amidst other historical structures like the Quwwat-ul-Islam
-        Mosque, marking the beginning of Islamic rule in India. </p>
-    <br>
-    <h2>History & Construction</h2>
-    <ul>
-        <li><b>Foundation (1199 AD):</b> Qutb-ud-din Aibak, a commander for Muhammad Ghori, began construction after
-            defeating Rajput rulers, laying the foundation for a victory tower and the nearby Quwwat-ul-Islam Mosque,
-            the first mosque built in India.</li>
+        <p>➢ Qutub Minar, a towering red sandstone victory monument in Delhi, was started by Qutb-ud-din Aibak in 1199 to
+            celebrate Muslim conquest, with its first story built, then expanded by Iltutmish with three more stories,
+            and
+            finally repaired and topped by Firoz Shah Tughlaq in the 14th century after lightning damage, serving as a
+            symbol of early Delhi Sultanate power and a call-to-prayer tower. This UNESCO site, featuring intricate
+            Arabic
+            inscriptions and Indo-Islamic architecture, stands amidst other historical structures like the
+            Quwwat-ul-Islam
+            Mosque, marking the beginning of Islamic rule in India. </p>
         <br>
-        <li><b>Expansion (Early 13th Century):</b> Aibak's successor and son-in-law, Iltutmish, added three more
-            stories, completing the main structure by 1220.</li>
-        <br>
-        <li><b>Repairs & Additions (14th Century):</b> A lightning strike damaged the top in 1369, prompting Firoz Shah
-            Tughlaq to repair it and add the fifth and final story. Sikandar Lodi also undertook repairs later.</li>
-        <br>
-        <li><b>Naming:</b> While likely named for Qutb-ud-din Aibak, some theories suggest it's named after the Sufi
-            saint Qutbuddin Bakhtiar Kaki, to whom Iltutmish dedicated it. </li>
-        <br>
-    </ul>
-    <h2>Features & Significance</h2>
-    <ul>
-        <li><b>Victory Tower:</b> Primarily built to commemorate Muslim victories in India.</li>
-        <br>
-        <li><b>Call to Prayer:</b> Also served as a minaret for the Quwwat-ul-Islam Mosque.</li><br>
-        <li><b>Architecture:</b> A tapering, five-story tower of red sandstone and marble, featuring alternating
-            flutings (rounded and angular) and balconies with honeycomb brackets.</li><br>
-        <li><b>Inscriptions:</b> Adorned with verses from the Quran and historical records in Arabic and Nagari scripts.
-        </li><br>
-        <li><b>Complex: </b> Part of a larger complex that includes the Alai-Darwaza Gate and other monuments,
-            showcasing Indo-Islamic art.</li>
-        <br>
-    </ul>
+        <h2>History & Construction</h2>
+        <ul>
+            <li><b>Foundation (1199 AD):</b> Qutb-ud-din Aibak, a commander for Muhammad Ghori, began construction after
+                defeating Rajput rulers, laying the foundation for a victory tower and the nearby Quwwat-ul-Islam
+                Mosque,
+                the first mosque built in India.</li>
+            <br>
+            <li><b>Expansion (Early 13th Century):</b> Aibak's successor and son-in-law, Iltutmish, added three more
+                stories, completing the main structure by 1220.</li>
+            <br>
+            <li><b>Repairs & Additions (14th Century):</b> A lightning strike damaged the top in 1369, prompting Firoz
+                Shah
+                Tughlaq to repair it and add the fifth and final story. Sikandar Lodi also undertook repairs later.</li>
+            <br>
+            <li><b>Naming:</b> While likely named for Qutb-ud-din Aibak, some theories suggest it's named after the Sufi
+                saint Qutbuddin Bakhtiar Kaki, to whom Iltutmish dedicated it. </li>
+            <br>
+        </ul>
+        <h2>Features & Significance</h2>
+        <ul>
+            <li><b>Victory Tower:</b> Primarily built to commemorate Muslim victories in India.</li>
+            <br>
+            <li><b>Call to Prayer:</b> Also served as a minaret for the Quwwat-ul-Islam Mosque.</li><br>
+            <li><b>Architecture:</b> A tapering, five-story tower of red sandstone and marble, featuring alternating
+                flutings (rounded and angular) and balconies with honeycomb brackets.</li><br>
+            <li><b>Inscriptions:</b> Adorned with verses from the Quran and historical records in Arabic and Nagari
+                scripts.
+            </li><br>
+            <li><b>Complex: </b> Part of a larger complex that includes the Alai-Darwaza Gate and other monuments,
+                showcasing Indo-Islamic art.</li>
+            <br>
+        </ul>
     </div>
+    <footer>
+        &copy;Sadik Mathakiya
+    </footer>
 </body>
 
 </html>

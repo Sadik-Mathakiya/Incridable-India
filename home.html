@@ -7,124 +7,133 @@
     <title>Document</title>
     <style>
         body {
-  background-image: url(./skyblue.jpg);
-  background-repeat: no-repeat;     
-  background-size: cover;            
-  background-position: center;        
-  background-attachment: fixed;       
-}
-        a{
-         text-decoration: none;
-        }
-        nav {
-        border: 2px solid black;
-        border-radius: 10px;
-            background-color: cornflowerblue;
-            padding:30px;
-            display:flex;
-            justify-content: space-around;
-            border-radius: 10px;
-            
+            background-image: url(./skyblue.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
         }
 
-            
-            .nav:hover {
-                
-                transition-timing-function: ease-in-out;
-                transition: 1.2s;
-                background-color: rgb(247, 217, 179);
-                padding: 15px 30px;
-                border-radius: 10px;
-                margin:-15px;
-                
-                
-            }
-            
-        
-        img{
+        a {
+            text-decoration: none;
+        }
+
+        nav {
+            border: 2px solid black;
+            border-radius: 10px;
+            background-color: cornflowerblue;
+            padding: 30px;
+            display: flex;
+            justify-content: space-around;
+            border-radius: 10px;
+
+        }
+
+
+        .nav:hover {
+
+            transition-timing-function: ease-in-out;
+            transition: 1.2s;
+            background-color: rgb(247, 217, 179);
+            padding: 15px 30px;
+            border-radius: 10px;
+            margin: -15px;
+
+
+        }
+
+
+        img {
             margin-left: 200px;
             border: 2px solid black;
             border-radius: 10px;
         }
-      
-        .content{
+
+        .content {
             border: 2px solid rgb(11, 8, 8);
             border-radius: 10px;
             margin-left: 100px;
             margin-right: 100px;
             margin-top: 350px;
             margin-bottom: 100px;
-             backdrop-filter:blur(90px);
-            box-shadow:inset 10px black;
-         padding-left: 20px;
+            backdrop-filter: blur(90px);
+            box-shadow: inset 10px black;
+            padding-left: 20px;
             padding-right: 20px;
-            
+
         }
-        video{
-            height:500px ;
+
+        video {
+            height: 500px;
             width: 600px;
             margin-left: 200px;
             margin-right: 200px;
             border: 2px solid black;
             border-radius: 10px;
         }
-        h1{
+
+        h1 {
             border-radius: 10px;
             border: 1px solid black;
-            margin-right: 410px;
-            margin-left:390px ;
+            margin-right: 400px;
+            margin-left: 390px;
             
         }
-        h1:hover{
+
+        h1:hover {
             transition: 1.2s;
-            transform:scale(1.01);
+            transform: scale(1.01);
             box-shadow: 10px black;
         }
-        p{
+
+        p {
             border-radius: 10px;
-            
+
         }
-        .flip-card{
+
+        .flip-card {
             background-color: transparent;
             perspective: 10000px;
             height: 300px;
-            
+
 
         }
-        .flip-card-inner{
-            transition:transform 1.3s;
+
+        .flip-card-inner {
+            transition: transform 1.3s;
             transform-style: preserve-3d;
             position: relative;
         }
-        
-        .flip-card:hover .flip-card-inner{
+
+        .flip-card:hover .flip-card-inner {
             transform: rotateY(180deg);
-}
-       .front ,.back{
-         position: absolute;
+        }
+
+        .front,
+        .back {
+            position:absolute;
             margin-top: 30px;
             margin-left: 120px;
             margin-right: 110px;
             backface-visibility: hidden;
-       }
-        
-           
-        
-        .back{
+        }
+
+
+
+        .back {
             transform: rotateY(180deg);
         }
-        footer{
+
+        footer {
             margin-top: 20px;
             padding-left: 100px;
-            background-color:cornflowerblue;
+            background-color: cornflowerblue;
             margin-left: -10px;
-             margin-right: -8px;
-             padding-top: 30px;
-             padding-bottom: 30px;
-             border: 2px solid black;
+            margin-right: -8px;
+            padding-top: 30px;
+            padding-bottom: 30px;
+            border: 2px solid black;
         }
-         
-    
     </style>
 </head>
 
@@ -142,63 +151,73 @@
 
     </nav>
     <div class="flip-card">
-   <div class="flip-card-inner">
-        <div class="front">
-             <img src="./image/incindia.jpg" alt="IMAGE NOT FOUNDED" align="center" height="500px" width="600px" >
-        </div>
-        <div class="back">
-             <video src="./video/Welcome_to_India_CINEMATIC_TRAVEL_FILM_1080p.mp4" autoplay controls height="500px" align="center"></video>
+        <div class="flip-card-inner">
+            <div class="front">
+                <img src="./image/incindia.jpg" alt="IMAGE NOT FOUNDED" align="center" height="500px" width="600px">
+            </div>
+            <div class="back">
+                <video src="./video/Welcome_to_India_CINEMATIC_TRAVEL_FILM_1080p.mp4" autoplay controls height="500px"
+                    align="center"></video>
+            </div>
         </div>
     </div>
-   </div>
     <div class="content">
         <h1 align="center">INCRIDEBLE INDIA</h1>
-    
-    <p>➢ India's tourism content showcases vast diversity, from cultural heritage (Taj Mahal, Ajanta Caves) and spiritual
-        sites (Pushkar) to adventure, wellness, eco-tourism, and medical tourism, driven by government initiatives like
-        Swadesh Darshan 2.0 and e-visas to boost domestic and international travel, with growing trends in niche markets
-        and increased digital engagement. Key resources include the Ministry of Tourism, Incredible India, and ITDC,
-        offering information on diverse destinations, festivals, and infrastructure.</p>
-        
+
+        <p>➢ India's tourism content showcases vast diversity, from cultural heritage (Taj Mahal, Ajanta Caves) and
+            spiritual
+            sites (Pushkar) to adventure, wellness, eco-tourism, and medical tourism, driven by government initiatives
+            like
+            Swadesh Darshan 2.0 and e-visas to boost domestic and international travel, with growing trends in niche
+            markets
+            and increased digital engagement. Key resources include the Ministry of Tourism, Incredible India, and ITDC,
+            offering information on diverse destinations, festivals, and infrastructure.</p>
+
         <p>
-            ➢ Incredible India is a global marketing campaign launched by the Government of India in 2002 to promote tourism, highlighting the nation's diverse culture, heritage, and geography. The campaign showcases India as a, spiritual, and adventurous destination, featuring landmarks like the Taj Mahal, Rajasthan forts, and Himalayan ranges
+            ➢ Incredible India is a global marketing campaign launched by the Government of India in 2002 to promote
+            tourism, highlighting the nation's diverse culture, heritage, and geography. The campaign showcases India as
+            a, spiritual, and adventurous destination, featuring landmarks like the Taj Mahal, Rajasthan forts, and
+            Himalayan ranges
         </p>
-    <ul>
-        <br>
-        <li><b>Cultural & Heritage: </b>Rich history with monuments like the Taj Mahal, Hawa Mahal, and Mahabalipuram.
-        </li>
-        <br>
-        <li><b>Spiritual & Pilgrimage:</b> A major draw for both domestic and international tourists, with destinations
-            like Pushkar.</li>
-        <br>
-        <li><b>Adventure & Nature: </b>Eco-tourism, wildlife, and adventure sports in diverse landscapes.</li>
-        <br>
-        <li><b>Medical Tourism: </b>A significant niche, attracting many foreign visitors for healthcare.</li>
-        <br>
-        <li><b>Niche Markets: </b>Includes MICE (Meetings, Incentives, Conferences, Exhibitions), sports, film, and
-            rural tourism. </li>
-        <br>
-        <li>
-            <b>Objective: </b>To brand India as a, top-tier tourist destination, boosting international arrivals and strengthening the nation's, image as a culturally rich, diverse, and, spiritual, destination.
-        </li>
-        <br>
-        <li>
-            <b>Monuments & Heritage: </b> Taj Mahal, Qutub Minar, Red Fort, Ajanta Caves, and Konark Sun Temple.
-        </li>
-        <br>
-        <li>
-            <b>Landscapes: </b> Himalayan ranges, Kerala backwaters, and various wildlife park.
-        </li>
-        <br>
-        <li>
-            <b>Experiences: </b>Yoga, Ayurveda, spirituality, and diverse cuisines.
-        </li>
-    </ul>
+        <ul>
+            <br>
+            <li><b>Cultural & Heritage: </b>Rich history with monuments like the Taj Mahal, Hawa Mahal, and
+                Mahabalipuram.
+            </li>
+            <br>
+            <li><b>Spiritual & Pilgrimage:</b> A major draw for both domestic and international tourists, with
+                destinations
+                like Pushkar.</li>
+            <br>
+            <li><b>Adventure & Nature: </b>Eco-tourism, wildlife, and adventure sports in diverse landscapes.</li>
+            <br>
+            <li><b>Medical Tourism: </b>A significant niche, attracting many foreign visitors for healthcare.</li>
+            <br>
+            <li><b>Niche Markets: </b>Includes MICE (Meetings, Incentives, Conferences, Exhibitions), sports, film, and
+                rural tourism. </li>
+            <br>
+            <li>
+                <b>Objective: </b>To brand India as a, top-tier tourist destination, boosting international arrivals and
+                strengthening the nation's, image as a culturally rich, diverse, and, spiritual, destination.
+            </li>
+            <br>
+            <li>
+                <b>Monuments & Heritage: </b> Taj Mahal, Qutub Minar, Red Fort, Ajanta Caves, and Konark Sun Temple.
+            </li>
+            <br>
+            <li>
+                <b>Landscapes: </b> Himalayan ranges, Kerala backwaters, and various wildlife park.
+            </li>
+            <br>
+            <li>
+                <b>Experiences: </b>Yoga, Ayurveda, spirituality, and diverse cuisines.
+            </li>
+        </ul>
     </div>
-   <footer>
-              &copy;Sadik Mathakiya
-   </footer>
-    
+    <footer>
+        &copy;Sadik Mathakiya
+    </footer>
+
 
 
 </body>
