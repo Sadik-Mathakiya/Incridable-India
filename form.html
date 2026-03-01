@@ -4,23 +4,238 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    
+    <title>Visitor Feedback Form</title>
+    <style>
+        
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('./skyblue.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+nav {
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: cornflowerblue;
+    padding: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.nav:hover {
+    transition: 1.2s ease-in-out;
+    background-color: rgb(247, 217, 179);
+    padding: 15px 30px;
+    border-radius: 10px;
+    margin: -15px;
+}
+
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+h1 {
+    color: #000;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 2.2rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+p {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    color: #444;
+    max-width: 600px;
+}
+
+
+.form-container {
+    background: rgba(255, 255, 255, 0.95);
+    border: 2px solid #000;
+    border-radius: 15px;
+    padding: 40px;
+    max-width: 600px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table tr {
+    margin-bottom: 20px;
+}
+
+table td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+table td:first-child {
+    font-weight: bold;
+    color: #000;
+    width: 140px;
+}
+
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: cornflowerblue;
+    box-shadow: 0 0 8px rgba(100, 149, 237, 0.5);
+}
+
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+label {
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+
+button {
+    padding: 12px 30px;
+    margin-right: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button[type="submit"] {
+    background-color: cornflowerblue;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background-color: #5a7bc8;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button[type="reset"] {
+    background-color: #f0ad4e;
+    color: white;
+}
+
+button[type="reset"]:hover {
+    background-color: #ec971f;
+    transform: scale(1.05);
+}
+
+footer {
+    background-color: cornflowerblue;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    margin: 20px;
+    font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+    .form-container {
+        padding: 20px;
+        max-width: 90%;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    table td:first-child {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    table td {
+        padding: 8px;
+        display: block;
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    nav {
+        padding: 10px;
+    }
+
+    nav a {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+}
+    </style>
 </head>
 
 <body>
     <nav>
-        <a href="./home.html">[HOME]</a>
+        <a href="./home.html">← HOME</a>
     </nav>
-    <h1>Visitor Analysis Form</h1>
+    <main>
+        <h1>Visitor Feedback Form</h1>
 
-    <p>
-        This form collects basic information to analyze website visitors.
-    </p>
+        <p>
+            We'd love to hear from you! Please share your feedback about your visit.
+        </p>
 
-    <form action="./thankyou.html" method="get" target="_blank" >
+        <div class="form-container">
+            <form action="./thankyou.html" method="get" target="_blank">
 
-        <table cellpadding="8">
+                <table cellpadding="8">
 
             <tr>
                 <td>Visitor Name:</td>
@@ -90,11 +305,12 @@
                 </td>
             </tr>
 
-        </table>
+                </table>
 
-    </form>
-
-<footer>
+            </form>
+        </div>
+    </main>
+    <footer>
         &copy;Sadik Mathakiya
     </footer>
 </body>
