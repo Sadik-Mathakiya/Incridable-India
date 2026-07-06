@@ -1,45 +1,81 @@
-IMPORTANT NOTICE: This license only applies if you downloaded this content as
-an unsubscribed user. If you are a premium user (ie, you pay a subscription)
-you are bound to the license terms described in the accompanying file
-"License premium.txt".
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>   ..    </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container py-5 w-50">
+    <h1 class="mb-4 text-center">COVID-19 Vaccine Registration Form</h1>
+    <form>
+      <div class="row mb-3">
+        <label class="col-sm-3 col-form-label">First Name</label>
+        <div class="col-sm-9">
+          <input type="text" class="form-control" name="firstName" placeholder="First Name" required>
+        </div>
+      </div>
 
----------------------
+      <div class="row mb-3">
+        <label class="col-sm-3 col-form-label">Last Name</label>
+        <div class="col-sm-9">
+          <input type="text" class="form-control" name="lastName" placeholder="Last Name" required>
+        </div>
+      </div>
 
-You must attribute the image to its author:
+      <div class="row mb-3">
+        <label class="col-sm-3 col-form-label">Aadhar Number</label>
+        <div class="col-sm-9">
+          <input type="text" class="form-control" name="aadhar" placeholder="Enter Aadhar Number" required>
+        </div>
+      </div>
 
-In order to use a content or a part of it, you must attribute it to Kjpargeter / Freepik,
-so we will be able to continue creating new graphic resources every day.
+      <div class="row mb-3">
+        <label class="col-sm-3 col-form-label">Vaccine Name</label>
+        <div class="col-sm-9">
+          <select class="form-select" name="vaccineName" required>
+            <option value="" selected>Please Select Vaccine Name</option>
+            <option value="covishield">Covishield</option>
+            <option value="covaxin">Covaxin</option>
+            <option value="sputnik">Sputnik V</option>
+          </select>
+        </div>
+      </div>
 
+      <div class="row mb-3">
+        <label class="col-sm-3 col-form-label">Vaccination Center Name</label>
+        <div class="col-sm-9">
+          <select class="form-select" name="centerName" required>
+            <option value="" selected>Please Select Vaccination Center Name</option>
+            <option value="center1">Center 1</option>
+            <option value="center2">Center 2</option>
+            <option value="center3">Center 3</option>
+          </select>
+        </div>
+      </div>
 
-How to attribute it?
+      <div class="row mb-3">
+        <label class="col-sm-3 col-form-label">Date of Dose</label>
+        <div class="col-sm-9">
+          <input type="date" class="form-control" name="doseDate" required>
+        </div>
+      </div>
 
-For websites:
+      <div class="row mb-3">
+        <label class="col-sm-3 col-form-label">Dose Number</label>
+        <div class="col-sm-9">
+          <input type="number" class="form-control" name="doseNumber" min="1" max="3" placeholder="1 or 2" required>
+        </div>
+      </div>
 
-Please, copy this code on your website to accredit the author:
-<a href="http://www.freepik.com">Designed by Kjpargeter / Freepik</a>
+      <div class="d-flex justify-content-center gap-2 mt-4">
+        <button type="submit" class="btn btn-primary">Click Here</button>
+        <button type="reset" class="btn btn-secondary">Cancel</button>
+      </div>
+    </form>
+  </div>
 
-For printing:
-
-Paste this text on the final work so the authorship is known.
-- For example, in the acknowledgements chapter of a book:
-"Designed by Kjpargeter / Freepik"
-
-
-You are free to use this image:
-
-- For both personal and commercial projects and to modify it.
-- In a website or presentation template or application or as part of your design.
-
-You are not allowed to:
-
-- Sub-license, resell or rent it.
-- Include it in any online or offline archive or database.
-
-The full terms of the license are described in section 7 of the Freepik
-terms of use, available online in the following link:
-
-  http://www.freepik.com/terms_of_use
-
-The terms described in the above link have precedence over the terms described
-in the present document. In case of disagreement, the Freepik Terms of Use
-will prevail.
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

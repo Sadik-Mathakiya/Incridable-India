@@ -7,7 +7,7 @@
     <title>Document</title>
     <style>
         body {
-            background-image: url(./skyblue.jpg);
+            background-image: url('./image/back.webp');
             background-repeat: no-repeat;
             background-size: cover;
             background-position: center;
@@ -33,12 +33,14 @@
             background-color: rgb(247, 217, 179);
             padding: 15px 30px;
             border-radius: 10px;
+            border: 2px solid black;
             margin: -15px;
         }
 
 
         img {
-            margin-left: 200px;
+            margin-left: 300px;
+            margin-top: 30px;
             border: 2px solid black;
             border-radius: 10px;
         }
@@ -48,9 +50,9 @@
             border-radius: 10px;
             margin-left: 100px;
             margin-right: 100px;
-            margin-top: 350px;
+            margin-top: 40px;
             margin-bottom: 100px;
-            backdrop-filter: blur(90px);
+            background-color:whitesmoke;
             box-shadow: inset 10px black;
             padding-left: 20px;
             padding-right: 20px;
@@ -60,8 +62,9 @@
         video {
             height: 500px;
             width: 600px;
-            margin-left: 200px;
+            margin-left: 300px;
             margin-right: 200px;
+            margin-top: 30px;
             border: 2px solid black;
             border-radius: 10px;
         }
@@ -71,7 +74,7 @@
             border: 1px solid black;
             margin-right: 400px;
             margin-left: 390px;
-            
+
         }
 
         h1:hover {
@@ -85,38 +88,7 @@
 
         }
 
-        .flip-card {
-            background-color: transparent;
-            perspective: 10000px;
-            height: 300px;
 
-
-        }
-
-        .flip-card-inner {
-            transition: transform 1.3s;
-            transform-style: preserve-3d;
-            position: relative;
-        }
-
-        .flip-card:hover .flip-card-inner {
-            transform: rotateY(180deg);
-        }
-
-        .front,
-        .back {
-            position:absolute;
-            margin-top: 30px;
-            margin-left: 120px;
-            margin-right: 110px;
-            backface-visibility: hidden;
-        }
-
-
-
-        .back {
-            transform: rotateY(180deg);
-        }
 
         footer {
             margin-top: 20px;
@@ -144,17 +116,13 @@
 
 
     </nav>
-    <div class="flip-card">
-        <div class="flip-card-inner">
-            <div class="front">
-                <img src="./image/incindia.jpg" alt="IMAGE NOT FOUNDED" align="center" height="500px" width="600px">
-            </div>
-            <div class="back">
-                <video src="./video/Welcome_to_India_CINEMATIC_TRAVEL_FILM_1080p.mp4" autoplay controls height="500px"
-                    align="center"></video>
-            </div>
-        </div>
-    </div>
+
+    <img src="./image/incindia.jpg" alt="IMAGE NOT FOUNDED" align="center" height="500px" width="600px">
+
+
+    <video src="./video/Welcome_to_India_CINEMATIC_TRAVEL_FILM_1080p.mp4" autoplay controls height="500px"
+        align="center"></video>
+
     <div class="content">
         <h1 align="center">INCRIDEBLE INDIA</h1>
 

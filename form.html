@@ -14,7 +14,7 @@
 }
 
 body {
-    background-image: url('./skyblue.jpg');
+    background-image: url('./image/back.webp');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -46,6 +46,7 @@ nav {
     padding: 15px 30px;
     border-radius: 10px;
     margin: -15px;
+    border: 2px solid  black;
 }
 
 
@@ -238,69 +239,62 @@ footer {
                 <table cellpadding="8">
 
             <tr>
-                <td>Visitor Name:</td>
-                <td><input type="text" name="visitor_name" id="name" required></td>
+                <td>Full Name:</td>
+                <td><input type="text" name="fullname" id="fullname" required maxlength="50"></td>
             </tr>
 
             <tr>
                 <td>Email:</td>
-                <td><input type="email" name="visitor_email" id="email" required></td>
+                <td><input type="email" name="email" id="email" required></td>
             </tr>
 
             <tr>
-                <td>Age Group:</td>
+                <td>Phone:</td>
+                <td><input type="tel" name="phone" id="phone" pattern="[0-9]{10}" maxlength="10" required placeholder="10 digits"></td>
+            </tr>
+
+            <tr>
+                <td>State:</td>
                 <td>
-                    <select name="age_group" id="age" required>
-                        <option value="">Select</option>
-                        <option>Below 18</option>
-                        <option>18 - 25</option>
-                        <option>26 - 35</option>
-                        <option>36 - 50</option>
-                        <option>Above 50</option>
+                    <select name="state" id="state" required>
+                        <option value="">Select your state</option>
+                        <option>Gujarat</option>
+                        <option>Maharashtra</option>
+                        <option>Rajasthan</option>
+                        <option>Delhi</option>
+                    
                     </select>
                 </td>
             </tr>
 
             <tr>
-                <td>Gender:</td>
+                <td>Inquiry Type:</td>
                 <td>
-                    <input type="radio" name="gender" id="male"> Male
-                    <input type="radio" name="gender" id="female"> Female
+                    <input type="radio" name="inquiry" value="support" required> Support
+                    <input type="radio" name="inquiry" value="sales"> Sales
+                    <input type="radio" name="inquiry" value="other"> Other
                 </td>
             </tr>
 
             <tr>
-                <td>Purpose of Visit:</td>
+                <td>Preferences:</td>
                 <td>
-                    <input type="checkbox" name="purpose" id="study"> Study
-                    <input type="checkbox" name="purpose" id="information"> Information
-                    <input type="checkbox" name="purpose" id="tourism"> Tourism
+                    <input type="checkbox" name="pref" value="newsletter"> Newsletter
+                    <input type="checkbox" name="pref" value="updates"> Updates
                 </td>
             </tr>
 
             <tr>
-                <td>How did you find this site?</td>
+                <td>Message:</td>
                 <td>
-                    <select name="source">
-                        <option>Search Engine</option>
-                        <option>Social Media</option>
-                        <option>Friend</option>
-                        <option>Direct Visit</option>
-                    </select>
-                </td>
-            </tr>
-
-            <tr>
-                <td>Feedback:</td>
-                <td>
-                    <textarea name="feedback" rows="4" cols="30"></textarea>
+                    <textarea name="message" rows="4" maxlength="500" required></textarea>
                 </td>
             </tr>
 
             <tr>
                 <td></td>
                 <td>
-                    <button type="submit" action="./thankyou.html">Submit</button>
+                    <button type="submit">Submit</button>
                     <button type="reset">Reset</button>
                 </td>
             </tr>
